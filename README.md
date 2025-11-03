@@ -60,7 +60,7 @@ To build a computer vision model that:
 | Metric | Value |
 |---------|--------|
 | Entries | **12** |
-| Exits   | **5** |
+| Exits   | **10** |
 | Output  | `output.avi` |
 
 ---
@@ -79,4 +79,3 @@ It can be used in malls, offices, and public areas to monitor visitor flow effic
 ## 👤 Author
 **Jaswant B**  
 *MCA 2nd Year*  
-AI Virtual Internship – November 2025  
